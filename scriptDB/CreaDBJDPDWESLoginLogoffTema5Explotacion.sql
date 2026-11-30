@@ -1,4 +1,3 @@
-USE DBJDPDWESLoginLogoffTema5;
 
 -- Creacion de la tabla T02_Departamento
 CREATE TABLE IF NOT EXISTS T02_Departamento (

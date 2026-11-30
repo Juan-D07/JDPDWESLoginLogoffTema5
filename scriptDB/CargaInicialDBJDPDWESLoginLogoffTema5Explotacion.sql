@@ -1,5 +1,3 @@
-USE DBJDPDWESLoginLogoffTema5;
-
 -- INCERSION DE DEPARTAMENTOS
 INSERT INTO T02_Departamento VALUES
 ('VTA', 'Departamento de Ventas y Comercialización', '2015-01-15 09:00:00', 1250500.75, NULL),
@@ -10,9 +8,9 @@ INSERT INTO T02_Departamento VALUES
 
 -- INCERSION DE DEPARTAMENTOS
 INSERT INTO T01_Usuario  VALUES
-('admin', SHA2('adminpaso', 256), 'Administrador del sistema', 0, null, 'admin'),
-('moises', SHA2('moisespaso', 256), 'Moisés Alberto Domínguez Cruz', 0, null, 'usuario'),
-('juan', SHA2('juanpaso', 256), 'Juan Rivera', 0, null, 'usuario'),
-('juanmi', SHA2('juanmipaso', 256), 'Juan Miguel Dominguez', 0, null, 'usuario'),
-('heraclio', SHA2('heracliopaso', 256), 'Heraclio', 0, null, 'usuario'),
-('amor', SHA2('amorpaso', 256), 'amor <3', 0, null, 'usuario');
+('admin', SHA2('adminpaso', 256), 'Administrador del sistema', 0, null, 'admin',null),
+('moises', SHA2('moisespaso', 256), 'Moisés Alberto Domínguez Cruz', 0, null, 'usuario',null),
+('juan', SHA2('juanpaso', 256), 'Juan Rivera', 0, null, 'usuario',null),
+('juanmi', SHA2('juanmipaso', 256), 'Juan Miguel Dominguez', 0, null, 'usuario',null),
+('heraclio', SHA2('heracliopaso', 256), 'Heraclio', 0, null, 'usuario',null),
+('amor', SHA2('amorpaso', 256), 'amor <3', 0, null, 'usuario',null);
